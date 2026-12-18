@@ -40,3 +40,8 @@
 #   name = "Categories"
 #   pageRef = "categories"
 #   weight = 20
+
+[[main]]
+  name = "Docs"
+  pageRef = "docs"
+  weight = 10
